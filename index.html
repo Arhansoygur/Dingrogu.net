@@ -1,0 +1,61 @@
+<link rel="stylesheet" href="style.css">
+<script src="game.js"></script>
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dingrogu V5 - Ultimate Galaxy RPG</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<canvas id="stars"></canvas>
+
+<div class="container">
+<h1>DINGROGU V5</h1>
+
+<div class="grid">
+
+<div class="panel">
+<h2>Oyuncu</h2>
+<div id="stats"></div>
+<button onclick="bountyMission()">🛰 Bounty Mission</button>
+</div>
+
+<div class="panel">
+<h2>Düşman</h2>
+<div id="enemyArea"></div>
+<button onclick="attack()">Attack</button>
+<button onclick="spawnBoss()">Spawn Boss</button>
+</div>
+
+<div class="panel">
+<h2>Inventory</h2>
+<div id="inventory"></div>
+</div>
+
+<div class="panel">
+<h2>Equipment</h2>
+<div id="equipment"></div>
+</div>
+
+<div class="panel">
+<h2>Shop</h2>
+<button onclick="buyPotion()">Potion (50)</button>
+<button onclick="buyBeskar()">Beskar (400)</button>
+<button onclick="buyJetpack()">Jetpack (300)</button>
+</div>
+
+<div class="panel">
+<h2>Skill Tree</h2>
+<div id="skills"></div>
+</div>
+
+</div>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>

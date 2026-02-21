@@ -1,0 +1,56 @@
+body{
+margin:0;
+font-family:'Orbitron',sans-serif;
+color:#00ff99;
+overflow-x:hidden;
+}
+
+canvas{
+position:fixed;
+top:0;
+left:0;
+z-index:-1;
+background:black;
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+padding:20px;
+}
+
+h1{text-align:center;text-shadow:0 0 15px #00ff99}
+
+.panel{
+background:rgba(20,0,40,0.85);
+border:1px solid #00ff99;
+border-radius:12px;
+padding:15px;
+margin:10px;
+box-shadow:0 0 15px #00ff99;
+}
+
+button{
+background:#140022;
+color:#00ff99;
+border:1px solid #00ff99;
+padding:8px 12px;
+margin:5px;
+cursor:pointer;
+border-radius:6px;
+}
+
+button:hover{
+background:#00ff99;
+color:black;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:15px;
+}
+
+.legendary{color:gold}
+.rare{color:deepskyblue}
+.common{color:white}
